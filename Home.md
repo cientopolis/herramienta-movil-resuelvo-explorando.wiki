@@ -1,4 +1,4 @@
-Welcome to the herramienta-movil-resuelvo-explorando wiki!
+Resuelvo Explorando
 
 
 **Resuelvo Explorando** es una aplicación móvil Android que puede ser configurada para ser usada en diferentes espacios físicos y con diferentes contenidos.
