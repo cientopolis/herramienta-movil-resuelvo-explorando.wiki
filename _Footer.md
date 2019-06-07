@@ -1,8 +1,6 @@
 Alejandra B. Lliteras.
 
-Lic. en Informática
-
-Mg. en Tecnología Informática Aplicada en Educación
+Mg. en Tecnología Informática Aplicada en Educación y Lic. en Informática.
 
 Investigador Asistente Asociado, CICPBA.
 
