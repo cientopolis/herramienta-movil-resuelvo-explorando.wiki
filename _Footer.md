@@ -1,0 +1,11 @@
+Alejandra B. Lliteras.
+
+Lic. en Informática
+
+Mg. en Tecnología Informática Aplicada en Educación
+
+Investigador Asistente Asociado, CICPBA.
+
+LIFIA - Laboratorio de Investigación y Formación en Informática Avanzada
+Facultad de Informática - Universidad Nacional de La Plata
+Calle 50 y 120 La Plata - 1900 Argentina
