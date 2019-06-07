@@ -1,1 +1,1 @@
-Las tecnologías usadas para desarrollar este módulo del proyecto son:
+Esta aplicación móvil fue desarrollada con Android Studio el cual utiliza Java
