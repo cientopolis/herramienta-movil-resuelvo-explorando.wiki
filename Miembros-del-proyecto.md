@@ -1,6 +1,6 @@
 **Responsable**
 
-* Mg. Lliteras Alejandra Beatriz
+* Alejandra Beatriz Lliteras
 
 **Becarios**
 
